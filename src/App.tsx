@@ -10,7 +10,6 @@ import {
   Bell,
   Search,
   Menu,
-  ChevronRight,
   Activity,
   Upload,
   ImagePlus,
