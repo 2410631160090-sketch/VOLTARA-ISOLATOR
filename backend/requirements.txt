@@ -1,0 +1,7 @@
+flask
+flask-cors
+ultralytics
+pillow
+psycopg[binary]
+python-dotenv
+numpy
